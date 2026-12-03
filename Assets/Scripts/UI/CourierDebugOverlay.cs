@@ -48,7 +48,7 @@ namespace LanternCourier.UI
         void OnOrderCompleted(DeliveryOrder order)
         {
             lastEvent = $"delivered #{order.Id}";
-            ShowToast(lastEvent);
+            ShowToast(lastEvent).Forget();
         }
 
         public async void FlashWarning(string text)
