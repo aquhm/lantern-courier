@@ -32,7 +32,7 @@ namespace LanternCourier.UI
         {
             GameSession.Instance.Wallet.Coins
                 .Subscribe(value => coins = value);
-            GameSession.Instance.FuelRatio.Subscribe(value => fuelRatio = value);
+            GameSession.Instance.FuelRatio.Subscribe(value => fuelRatio = value).AddTo(this);
             board.OrderCompleted += OnOrderCompleted;
             toast.text = string.Empty;
         }
